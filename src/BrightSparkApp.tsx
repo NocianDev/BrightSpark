@@ -26,7 +26,7 @@ const BrightSparkApp: React.FC = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <header className="flex items-center justify-between py-4">
           <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-lg grid place-items-center font-extrabold bg-gradient-to-br from-pink-500 to-cyan-400 text-slate-900 shadow-lg">BS</div>
+            <div className="w-12 h-12 rounded-lg grid place-items-center font-extrabold bg-gradient-to-br from-pink-500 to-cyan-400 text-white shadow-lg">BS</div>
             <div>
               <h1 className="text-lg font-semibold leading-tight">BrightSpark</h1>
               <p className="text-sm opacity-80">Soluciones web profesionales — Diseño y rendimiento</p>
@@ -65,14 +65,14 @@ const BrightSparkApp: React.FC = () => {
         <main>
           <section className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div className="space-y-6">
-              <span className="inline-flex items-center px-3 py-1 rounded-full bg-yellow-300 text-slate-900 font-semibold text-sm">Lanzamiento · 2025</span>
+              <span className="inline-flex items-center px-3 py-1 rounded-full bg-yellow-300 text-slate-900 font-semibold text-sm">Lanzamiento · 2024</span>
 
               <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight">Landing profesional y optimizada para empresas</h2>
 
               <p className="text-slate-200 max-w-prose">BrightSpark ofrece páginas orientadas a resultados: enfoque en velocidad, conversión y una experiencia coherente para clientes y socios. Componentes accesibles y listos para integrar en su flujo de trabajo.</p>
 
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <a href="#contact" className="inline-flex items-center justify-center px-5 py-3 rounded-md bg-gradient-to-r from-pink-500 to-cyan-400 text-slate-900 font-semibold shadow">Contactar</a>
+                <a href="#contact" className="inline-flex items-center justify-center px-5 py-3 rounded-md bg-gradient-to-r from-pink-500 to-cyan-400 text-white font-semibold shadow">Contactar</a>
                 <a href="#pricing" className="inline-flex items-center justify-center px-5 py-3 rounded-md border border-white/10">Ver precios</a>
               </div>
 
@@ -118,7 +118,7 @@ const BrightSparkApp: React.FC = () => {
             <div className="bg-white/5 rounded-xl p-6">
               <h4 className="font-semibold">Plan Básico</h4>
               <p className="mt-2 text-sm opacity-80">Ideal para pequeñas empresas</p>
-              <div className="mt-4 text-2xl font-extrabold">$0</div>
+              <div className="mt-4 text-2xl font-extrabold">$500</div>
             </div>
             <div className="bg-white/5 rounded-xl p-6">
               <h4 className="font-semibold">Plan Pro</h4>
@@ -136,7 +136,7 @@ const BrightSparkApp: React.FC = () => {
                 <textarea name="message" rows={4} placeholder="¿Qué necesita su empresa?" className="md:col-span-2 p-3 rounded-md bg-transparent border border-white/10" />
 
                 <div className="md:col-span-2 flex items-center gap-3">
-                  <button type="submit" className="px-5 py-3 rounded-md bg-gradient-to-r from-pink-500 to-cyan-400 text-slate-900 font-semibold">Enviar</button>
+                  <button type="submit" className="px-5 py-3 rounded-md bg-gradient-to-r from-pink-500 to-cyan-400 text-white font-semibold">Enviar</button>
                   <div className="text-sm opacity-70">Opción de integración con CRM disponible en proyectos Pro.</div>
                 </div>
               </form>
@@ -144,7 +144,7 @@ const BrightSparkApp: React.FC = () => {
           </section>
 
           <footer className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 opacity-90">
-            <div>© <strong>BrightSpark</strong> 2025</div>
+            <div>© <strong>BrightSpark</strong> 2024</div>
             <div className="text-sm">Hecho con ✨ para su negocio</div>
           </footer>
         </main>
