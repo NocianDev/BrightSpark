@@ -36,7 +36,7 @@ const BrightSparkApp: React.FC = () => {
           <nav className="hidden md:flex items-center gap-3">
             <a href="#features" className="px-3 py-2 rounded-md hover:bg-white/5">Características</a>
             <a href="#pricing" className="px-3 py-2 rounded-md hover:bg-white/5">Precios</a>
-            <a href="#contact" className="px-3 py-2 rounded-md bg-gradient-to-r from-cyan-400 to-pink-500 text-slate-900 font-semibold">Contrata ahora</a>
+            <a href="#contact" className="px-3 py-2 rounded-md bg-gradient-to-r from-cyan-400 to-pink-500 text-slate-900 text-white font-semibold">Contrata ahora</a>
           </nav>
 
           <div className="md:hidden">
